@@ -1,5 +1,12 @@
 import { initializeApp, getApps, getApp } from "firebase/app";
-import { getAuth, GoogleAuthProvider } from "firebase/auth";
+import {
+  getAuth,
+  initializeAuth,
+  indexedDBLocalPersistence,
+  browserLocalPersistence,
+  browserSessionPersistence,
+  GoogleAuthProvider,
+} from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
@@ -12,6 +19,22 @@ const firebaseConfig = {
 };
 
 export const app = getApps().length ? getApp() : initializeApp(firebaseConfig);
-export const auth = getAuth(app);
+// Auth SANS résolveur popup/redirect : Firebase ne charge plus l'iframe
+// /__/auth/iframe.js (~93 Ko, ~1,5 s de chaîne critique) au démarrage de chaque
+// page. Le résolveur (browserPopupRedirectResolver) est fourni uniquement au
+// moment d'une connexion Google (voir AuthContext). La session déjà enregistrée
+// est relue depuis IndexedDB sans iframe.
+function createAuth() {
+  if (typeof window === "undefined") return getAuth(app);
+  try {
+    return initializeAuth(app, {
+      persistence: [indexedDBLocalPersistence, browserLocalPersistence, browserSessionPersistence],
+    });
+  } catch {
+    // Déjà initialisé (rechargement à chaud, etc.)
+    return getAuth(app);
+  }
+}
+export const auth = createAuth();
 export const db = getFirestore(app);
 export const googleProvider = new GoogleAuthProvider();

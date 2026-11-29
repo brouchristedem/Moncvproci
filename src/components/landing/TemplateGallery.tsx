@@ -114,7 +114,7 @@ export default function TemplateGallery({ showCompare = true, showFilters = true
         <>
           {/* Filtres */}
           <div className="flex flex-wrap items-center gap-2 mb-3">
-            <span className="flex items-center gap-1 text-xs text-foreground/40 mr-1">
+            <span className="flex items-center gap-1 text-xs text-foreground/65 mr-1">
               <Columns3 size={13} /> Filtrer :
             </span>
             <button
@@ -138,7 +138,7 @@ export default function TemplateGallery({ showCompare = true, showFilters = true
           </div>
 
           <div className="flex flex-wrap items-center gap-2 mb-5">
-            <span className="flex items-center gap-1 text-xs text-foreground/40 mr-1">
+            <span className="flex items-center gap-1 text-xs text-foreground/65 mr-1">
               <ShieldCheck size={13} /> Style :
             </span>
             <button
@@ -158,13 +158,13 @@ export default function TemplateGallery({ showCompare = true, showFilters = true
             ))}
           </div>
           {categorieFiltre !== "toutes" && (
-            <p className="text-xs text-foreground/45 -mt-2 mb-4">{CATEGORIES[categorieFiltre].description}</p>
+            <p className="text-xs text-foreground/65 -mt-2 mb-4">{CATEGORIES[categorieFiltre].description}</p>
           )}
         </>
       )}
 
       <div className="flex items-center justify-between gap-2 mb-3">
-        <p className="text-xs text-foreground/40">
+        <p className="text-xs text-foreground/65">
           {filtered.length} modèle{filtered.length > 1 ? "s" : ""}
         </p>
         <div className="flex items-center gap-2">
@@ -222,7 +222,7 @@ export default function TemplateGallery({ showCompare = true, showFilters = true
 
               {tpl.id === POPULAR_ID && (
                 <span
-                  className={`absolute top-2 flex items-center gap-1 rounded-full bg-[#F26B1D] text-white px-2 py-0.5 text-[9px] font-semibold ${
+                  className={`absolute top-2 flex items-center gap-1 rounded-full bg-[#C44D0A] text-white px-2 py-0.5 text-[9px] font-semibold ${
                     showCompare ? "left-1/2 -translate-x-1/2" : "right-2"
                   }`}
                 >
@@ -247,7 +247,7 @@ export default function TemplateGallery({ showCompare = true, showFilters = true
 
               <div className="p-3 border-t border-border">
                 <p className="font-medium text-sm truncate">{tpl.nom}</p>
-                <p className="text-[11px] text-foreground/45 mt-0.5 line-clamp-1">{tpl.style}</p>
+                <p className="text-[11px] text-foreground/65 mt-0.5 line-clamp-1">{tpl.style}</p>
                 <Link
                   href={`/editor?template=${tpl.id}`}
                   className="inline-flex items-center gap-1 mt-2 text-xs font-medium text-[#157A52] group-hover:underline"
@@ -274,7 +274,7 @@ export default function TemplateGallery({ showCompare = true, showFilters = true
             <span className="text-sm font-medium">
               Voir les {hiddenCount} autres modèle{hiddenCount > 1 ? "s" : ""}
             </span>
-            <span className="text-[11px] text-foreground/45">Cliquez pour afficher toute la galerie</span>
+            <span className="text-[11px] text-foreground/65">Cliquez pour afficher toute la galerie</span>
           </button>
         )}
       </div>
@@ -335,7 +335,7 @@ export default function TemplateGallery({ showCompare = true, showFilters = true
                   </div>
                   <div className="p-3 border-t border-border">
                     <p className="font-medium text-sm">{tpl.nom}</p>
-                    <p className="text-[11px] text-foreground/45 mt-0.5">{tpl.style}</p>
+                    <p className="text-[11px] text-foreground/65 mt-0.5">{tpl.style}</p>
                     <Link
                       href={`/editor?template=${tpl.id}`}
                       className="inline-flex items-center gap-1 mt-2 text-xs font-medium text-brand-600 hover:underline"

@@ -51,7 +51,7 @@ export default function ProfileSelector() {
 
       {suggestion && suggestedTemplates.length > 0 && (
         <div className="max-w-3xl mx-auto">
-          <p className="text-center text-xs text-foreground/45 mb-4">
+          <p className="text-center text-xs text-foreground/65 mb-4">
             {suggestion.emoji} {suggestion.label} — 3 modèles qui pourraient vous convenir
           </p>
           <div className="grid grid-cols-3 gap-3 sm:gap-4">

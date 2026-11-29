@@ -34,6 +34,8 @@ const FOREST = "#0C3B2E";
 const DEEP = "#08251D";
 const EMERALD = "#157A52";
 const ORANGE = "#F26B1D";
+// Orange plus foncé pour les fonds portant du texte blanc (contraste WCAG AA ≥ 4,5).
+const ORANGE_BTN = "#C44D0A";
 const MINT = "#E3F0E9";
 const PAPER = "#F4F9F6";
 const INK = "#1A2E28";
@@ -94,7 +96,7 @@ export default function Home() {
         <Link
           href="/scanner-cv"
           className="flex items-center justify-center gap-2 px-4 py-2.5 text-center text-[13px] sm:text-sm font-semibold hover:brightness-110 transition"
-          style={{ background: ORANGE }}
+          style={{ background: ORANGE_BTN }}
         >
           <ScanSearch size={16} className="flex-shrink-0" />
           <span>Scanner ATS gratuit : ton CV passe-t-il les logiciels de tri ?</span>
@@ -112,7 +114,7 @@ export default function Home() {
             <a href="#tarifs" className="hover:text-white transition">Tarifs</a>
             <Link href="/scanner-cv" className="inline-flex items-center gap-2 font-semibold text-white hover:opacity-90 transition">
               Scanner mon CV
-              <span className="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide" style={{ background: ORANGE }}>Gratuit</span>
+              <span className="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide" style={{ background: ORANGE_BTN }}>Gratuit</span>
             </Link>
             <a href="#faq" className="hover:text-white transition">FAQ</a>
           </nav>
@@ -125,7 +127,7 @@ export default function Home() {
             <Link
               href={ctaHref}
               className={`rounded-full px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110 ${focus}`}
-              style={{ background: ORANGE, outlineColor: "#fff" }}
+              style={{ background: ORANGE_BTN, outlineColor: "#fff" }}
             >
               Créer mon CV
             </Link>
@@ -151,14 +153,14 @@ export default function Home() {
               <span className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold">15 modèles</span>
               <Link href="/scanner-cv" className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold hover:bg-white/20 transition">Scanner ATS gratuit</Link>
               <span className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold">Paiement Mobile Money</span>
-              <span className="rounded-full px-4 py-2 text-sm font-semibold text-white" style={{ background: ORANGE }}>Dès {formatFcfa(OFFERS.cv.price)} FCFA</span>
+              <span className="rounded-full px-4 py-2 text-sm font-semibold text-white" style={{ background: ORANGE_BTN }}>Dès {formatFcfa(OFFERS.cv.price)} FCFA</span>
             </div>
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
               <Link
                 href={ctaHref}
                 className={`inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-bold text-white transition hover:brightness-110 ${focus}`}
-                style={{ background: ORANGE, outlineColor: "#fff", minHeight: 52 }}
+                style={{ background: ORANGE_BTN, outlineColor: "#fff", minHeight: 52 }}
               >
                 Créer mon CV <ArrowRight size={18} />
               </Link>
@@ -205,7 +207,7 @@ export default function Home() {
             <Link
               href="/scanner-cv"
               className={`inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-bold text-white transition hover:brightness-110 ${focus}`}
-              style={{ background: ORANGE, outlineColor: FOREST, minHeight: 52 }}
+              style={{ background: ORANGE_BTN, outlineColor: FOREST, minHeight: 52 }}
             >
               Scanner mon CV gratuitement <ArrowRight size={18} />
             </Link>
@@ -315,7 +317,7 @@ export default function Home() {
                   style={{ color: INK, boxShadow: c.highlight ? `0 0 0 3px ${ORANGE}` : "none" }}
                 >
                   {c.highlight && (
-                    <span className="absolute -top-3.5 left-7 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-white" style={{ background: ORANGE }}>
+                    <span className="absolute -top-3.5 left-7 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-white" style={{ background: ORANGE_BTN }}>
                       Avec lettre
                     </span>
                   )}
@@ -335,7 +337,7 @@ export default function Home() {
                   <Link
                     href={ctaHref}
                     className={`mt-auto flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-bold text-white transition hover:brightness-110 ${focus}`}
-                    style={{ background: c.highlight ? ORANGE : FOREST, outlineColor: FOREST }}
+                    style={{ background: c.highlight ? ORANGE_BTN : FOREST, outlineColor: FOREST }}
                   >
                     Créer mon CV <ArrowRight size={16} />
                   </Link>
@@ -383,7 +385,7 @@ export default function Home() {
             <Link
               href={ctaHref}
               className={`inline-flex items-center justify-center gap-2 rounded-full px-9 py-4 text-base font-bold text-white transition hover:brightness-110 ${focus}`}
-              style={{ background: ORANGE, outlineColor: "#fff", minHeight: 52 }}
+              style={{ background: ORANGE_BTN, outlineColor: "#fff", minHeight: 52 }}
             >
               Créer mon CV <ArrowRight size={18} />
             </Link>
@@ -436,7 +438,7 @@ export default function Home() {
           href={ctaHref}
           tabIndex={showSticky ? 0 : -1}
           className="flex items-center justify-center gap-2 rounded-full px-5 py-3.5 text-[15px] font-bold text-white"
-          style={{ background: ORANGE }}
+          style={{ background: ORANGE_BTN }}
         >
           Dès {formatFcfa(OFFERS.cv.price)} FCFA · Créer mon CV <ArrowRight size={16} />
         </Link>

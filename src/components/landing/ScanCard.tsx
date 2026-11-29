@@ -94,11 +94,11 @@ export default function ScanCard() {
             <span className="h-2 w-2 rounded-full" style={{ background: `${INK}26` }} />
             <span className="h-2 w-2 rounded-full" style={{ background: `${INK}26` }} />
           </div>
-          <span className="ml-2 font-['JetBrains_Mono'] text-[10px] uppercase tracking-[0.16em]" style={{ color: `${INK}66` }}>
+          <span className="ml-2 font-mono text-[10px] uppercase tracking-[0.16em]" style={{ color: `${INK}66` }}>
             Analyse.pdf
           </span>
           <span
-            className="ml-auto flex items-center gap-1 rounded-full px-2 py-0.5 font-['JetBrains_Mono'] text-[9px] uppercase tracking-wide"
+            className="ml-auto flex items-center gap-1 rounded-full px-2 py-0.5 font-mono text-[9px] uppercase tracking-wide"
             style={{ background: MINT, color: EMERALD }}
           >
             <span className={`h-1.5 w-1.5 rounded-full ${sweeping ? "animate-pulse" : ""}`} style={{ background: EMERALD }} />
@@ -185,7 +185,7 @@ export default function ScanCard() {
               <span className="block text-[10px] font-semibold uppercase tracking-[0.14em] mb-0.5" style={{ color: `${INK}66` }}>
                 Contrôle de l&apos;éditeur
               </span>
-              <span className="text-2xl font-bold tabular-nums font-['Space_Grotesk']" style={{ color: EMERALD }}>
+              <span className="text-2xl font-bold tabular-nums font-display" style={{ color: EMERALD }}>
                 {started ? score : 0} points
               </span>
             </div>

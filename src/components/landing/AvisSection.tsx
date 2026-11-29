@@ -16,7 +16,7 @@ interface Avis {
 
 function Stars({ note, size }: { note: number; size: number }) {
   return (
-    <div className="flex gap-0.5" aria-label={`${note} sur 5 étoiles`}>
+    <div className="flex gap-0.5" role="img" aria-label={`${note} sur 5 étoiles`}>
       {Array.from({ length: 5 }).map((_, i) => (
         <Star
           key={i}
@@ -32,7 +32,7 @@ function Stars({ note, size }: { note: number; size: number }) {
 function CarteGrande({ a }: { a: Avis }) {
   return (
     <div className="flex flex-col items-center text-center rounded-2xl border border-[#E3F0E9] bg-white p-6 shadow-[0_12px_28px_-16px_rgba(12,59,46,0.18)]">
-      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#E3F0E9] text-[#157A52] font-['Space_Grotesk'] font-bold text-sm mb-3">
+      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#E3F0E9] text-[#157A52] font-display font-bold text-sm mb-3">
         {a.nom.trim().charAt(0).toUpperCase()}
       </span>
       <div className="mb-3">
@@ -50,7 +50,7 @@ function CartePetite({ a, className = "" }: { a: Avis; className?: string }) {
   return (
     <div className={`rounded-2xl border border-[#E3F0E9] bg-white p-4 ${className}`}>
       <div className="flex items-center gap-2 mb-2">
-        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#E3F0E9] text-[#157A52] font-['Space_Grotesk'] font-bold text-xs">
+        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#E3F0E9] text-[#157A52] font-display font-bold text-xs">
           {a.nom.trim().charAt(0).toUpperCase()}
         </span>
         <div className="min-w-0">
@@ -119,7 +119,7 @@ export default function AvisSection() {
               <CartePetite key={a.id} a={a} className="snap-start shrink-0 w-[240px]" />
             ))}
           </div>
-          <p className="text-center text-[11px] text-[#1A2E28]/40 mt-1">
+          <p className="text-center text-[11px] text-[#1A2E28]/65 mt-1">
             {n} avis — faites défiler →
           </p>
         </div>

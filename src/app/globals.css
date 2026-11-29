@@ -26,9 +26,9 @@
   --color-border: var(--border);
   /* Unifié avec la landing page (2026-09) : Inter pour le corps, Space
      Grotesk réservée aux titres/chiffres forts via font-display. */
-  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
-  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: var(--font-inter), "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --font-display: var(--font-space), "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-jbmono), "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* Palette "brand" — reprend exactement la palette validée sur la landing
      page (forêt/émeraude) plutôt que l'ancien vert générique, pour que

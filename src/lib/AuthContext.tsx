@@ -11,6 +11,7 @@ import {
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
   sendPasswordResetEmail,
+  browserPopupRedirectResolver,
 } from "firebase/auth";
 import {
   doc,
@@ -185,10 +186,32 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     // Récupère le résultat d'une éventuelle redirection Google en cours,
     // pour éviter de rester bloqué si l'utilisateur revient d'un rechargement.
-    getRedirectResult(auth).catch((err) => {
-      console.error("Erreur de redirection Google:", err);
-      setAuthError(err?.message || String(err));
-    });
+    // Le résolveur charge l'iframe Firebase (lourde) : on le fait tout de suite
+    // seulement si une redirection Google est en cours, sinon après le
+    // chargement de la page et en temps mort, pour ne pas ralentir l'affichage.
+    const checkRedirect = () =>
+      getRedirectResult(auth, browserPopupRedirectResolver).catch((err) => {
+        console.error("Erreur de redirection Google:", err);
+        setAuthError(err?.message || String(err));
+      });
+    let pending = false;
+    try {
+      pending = sessionStorage.getItem("gRedirectPending") === "1";
+      if (pending) sessionStorage.removeItem("gRedirectPending");
+    } catch {}
+    let idleId: number | undefined;
+    let timeoutId: number | undefined;
+    if (pending) {
+      void checkRedirect();
+    } else {
+      const run = () => {
+        const w = window as Window & { requestIdleCallback?: (cb: () => void) => number };
+        if (w.requestIdleCallback) idleId = w.requestIdleCallback(() => void checkRedirect());
+        else timeoutId = window.setTimeout(() => void checkRedirect(), 3000);
+      };
+      if (document.readyState === "complete") run();
+      else window.addEventListener("load", run, { once: true });
+    }
 
     const unsub = onAuthStateChanged(auth, async (u) => {
       try {
@@ -267,7 +290,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         setLoading(false);
       }
     });
-    return () => unsub();
+    return () => {
+      unsub();
+      const w = window as Window & { cancelIdleCallback?: (id: number) => void };
+      if (idleId !== undefined) w.cancelIdleCallback?.(idleId);
+      if (timeoutId !== undefined) window.clearTimeout(timeoutId);
+    };
   }, [reset]);
 
   // Rafraîchit l'état au moment précis où le pass expire (page restée ouverte).
@@ -282,7 +310,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   const signInWithGoogle = useCallback(async () => {
     try {
-      await signInWithPopup(auth, googleProvider);
+      await signInWithPopup(auth, googleProvider, browserPopupRedirectResolver);
     } catch (err) {
       const code = (err as { code?: string })?.code || "";
       // Si la popup est bloquée, fermée, ou non supportée, on bascule sur la redirection.
@@ -292,7 +320,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         code === "auth/cancelled-popup-request" ||
         code === "auth/operation-not-supported-in-this-environment"
       ) {
-        await signInWithRedirect(auth, googleProvider);
+        try {
+          sessionStorage.setItem("gRedirectPending", "1");
+        } catch {}
+        await signInWithRedirect(auth, googleProvider, browserPopupRedirectResolver);
         return;
       }
       throw err;
