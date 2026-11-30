@@ -158,5 +158,13 @@
     "key": "CV Stage : trop lourd",
     "source": "ia",
     "instagram": "publié (affiche + reel)"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "offer",
+    "id": "offer",
+    "key": "offre",
+    "source": "banque",
+    "instagram": "publié (affiche + reel)"
   }
 ]
