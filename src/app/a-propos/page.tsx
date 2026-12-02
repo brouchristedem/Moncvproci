@@ -102,7 +102,7 @@ export default function AProposPage() {
         </section>
 
         <p className="text-xs pt-6 border-t" style={{ borderColor: MINT, color: `${INK}80` }}>
-          Un site Edem Digital Group
+          Un site créé par Christ Edem
         </p>
       </main>
     </div>
