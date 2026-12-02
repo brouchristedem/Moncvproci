@@ -166,5 +166,13 @@
     "key": "offre",
     "source": "banque",
     "instagram": "publié (affiche + reel)"
+  },
+  {
+    "date": "2026-12-02",
+    "type": "tip",
+    "id": "tip-debutant",
+    "key": "Pas encore d'expérience ?",
+    "source": "banque",
+    "instagram": "publié (affiche + reel)"
   }
 ]
