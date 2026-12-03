@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "À propos",
   description:
-    "Christ Edem, étudiant en Licence 3 Administration des Affaires (spécialisation logistique) à Abidjan et développeur full-stack, crée MON CV PRO CI : créateur de CV et scanner ATS gratuit pour les étudiants et chercheurs d'emploi en Côte d'Ivoire.",
+    "Christ Edem, étudiant et développeur à Abidjan, a créé MON CV PRO CI : créateur de CV et scanner ATS gratuit pour les chercheurs d'emploi en Côte d'Ivoire.",
 };
 
 // Adresse du portfolio : à renseigner ici (une seule fois) pour qu'elle

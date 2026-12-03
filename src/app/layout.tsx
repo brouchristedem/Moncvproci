@@ -15,7 +15,7 @@ const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500"
 const siteUrl = "https://moncvproci.com";
 const title = "MON CV PRO CI — Créer un CV professionnel en ligne en Côte d'Ivoire";
 const description =
-  "Créez votre CV professionnel en ligne en Côte d'Ivoire : 15 modèles, aperçu avant paiement, lettre de motivation assortie, dès 1 000 FCFA, modifications et téléchargements illimités. Paiement Mobile Money ou carte, sans abonnement.";
+  "Créez votre CV professionnel en Côte d'Ivoire : 15 modèles, lettre de motivation assortie, aperçu avant paiement, dès 1 000 FCFA. Sans abonnement.";
 
 // Explicite plutôt que de laisser Next.js déduire un viewport par défaut :
 // certaines versions de Safari iPad appliquent un zoom/scaling incohérent
@@ -167,9 +167,9 @@ export default function RootLayout({
               keywords:
                 "créer un CV, CV en ligne, CV professionnel, modèle de CV, CV Côte d'Ivoire, CV Abidjan, lettre de motivation, CV compatible ATS",
               offers: [
-                { "@type": "Offer", name: "CV seul (24 heures)", priceCurrency: "XOF", price: "1000" },
-                { "@type": "Offer", name: "Pack 30 jours (CV + lettre de motivation)", priceCurrency: "XOF", price: "2000" },
-                { "@type": "Offer", name: "Pack 1 an (CV + lettre de motivation)", priceCurrency: "XOF", price: "10000" },
+                { "@type": "Offer", name: "CV seul (24 heures)", priceCurrency: "XOF", price: "1000", url: siteUrl, availability: "https://schema.org/InStock" },
+                { "@type": "Offer", name: "Pack 30 jours (CV + lettre de motivation)", priceCurrency: "XOF", price: "2000", url: siteUrl, availability: "https://schema.org/InStock" },
+                { "@type": "Offer", name: "Pack 1 an (CV + lettre de motivation)", priceCurrency: "XOF", price: "10000", url: siteUrl, availability: "https://schema.org/InStock" },
               ],
               inLanguage: ["fr", "en"],
             }),
