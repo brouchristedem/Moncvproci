@@ -122,7 +122,7 @@ export const metadata: Metadata = {
     description,
     images: [
       {
-        url: "/og-image-v7.png",
+        url: "/og-image-v8.png",
         width: 1200,
         height: 630,
         alt: "MON CV PRO CI — Ton CV mérite d'être lu. 15 modèles, lettre de motivation, dès 1 000 FCFA",
@@ -133,7 +133,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["/og-image-v7.png"],
+    images: ["/og-image-v8.png"],
   },
 };
 
