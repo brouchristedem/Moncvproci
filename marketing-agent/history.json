@@ -182,5 +182,13 @@
     "key": "Photo floue = CV ignoré",
     "source": "ia",
     "instagram": "publié (affiche + reel)"
+  },
+  {
+    "date": "2026-12-05",
+    "type": "question",
+    "id": "ai-1796487529034",
+    "key": "Ta mise en page fait-il vibrer ton recruteur?",
+    "source": "ia",
+    "instagram": "publié (affiche + reel)"
   }
 ]
