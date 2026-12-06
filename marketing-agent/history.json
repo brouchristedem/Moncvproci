@@ -190,5 +190,13 @@
     "key": "Ta mise en page fait-il vibrer ton recruteur?",
     "source": "ia",
     "instagram": "publié (affiche + reel)"
+  },
+  {
+    "date": "2026-12-06",
+    "type": "rule",
+    "id": "ai-1796573886594",
+    "key": "Nomme ton fichier CV_Prenom_Nom.pdf",
+    "source": "ia",
+    "instagram": "publié (affiche + reel)"
   }
 ]
