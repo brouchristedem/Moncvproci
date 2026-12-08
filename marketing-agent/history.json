@@ -206,5 +206,13 @@
     "key": "3 pièges à éviter sur WhatsApp/email",
     "source": "ia",
     "instagram": "publié (affiche + reel)"
+  },
+  {
+    "date": "2026-12-08",
+    "type": "rule",
+    "id": "r-vite",
+    "key": "Ton CV doit se lire vite.",
+    "source": "banque",
+    "instagram": "publié (affiche + reel)"
   }
 ]
