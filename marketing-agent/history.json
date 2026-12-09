@@ -214,5 +214,13 @@
     "key": "Ton CV doit se lire vite.",
     "source": "banque",
     "instagram": "publié (affiche + reel)"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "offer",
+    "id": "offer",
+    "key": "offre",
+    "source": "banque",
+    "instagram": "échec : Instagram : Error validating application. Application has been deleted."
   }
 ]
