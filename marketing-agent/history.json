@@ -222,5 +222,13 @@
     "key": "offre",
     "source": "banque",
     "instagram": "échec : Instagram : Error validating application. Application has been deleted."
+  },
+  {
+    "date": "2026-12-10",
+    "type": "tip",
+    "id": "tip-lettre",
+    "key": "Une lettre de motivation qui se lit",
+    "source": "banque",
+    "instagram": "échec : Instagram : Error validating application. Application has been deleted."
   }
 ]
