@@ -246,5 +246,13 @@
     "key": "Tu envoies ton CV en quel format ?",
     "source": "banque",
     "instagram": "échec : Instagram : Error validating application. Application has been deleted."
+  },
+  {
+    "date": "2026-12-13",
+    "type": "rule",
+    "id": "ai-1797201971371",
+    "key": "Envoie CV PDF sans espaces ni accents",
+    "source": "ia",
+    "instagram": "échec : Instagram : Error validating application. Application has been deleted."
   }
 ]
