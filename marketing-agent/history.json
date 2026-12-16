@@ -270,5 +270,13 @@
     "key": "Formation : détail crucial",
     "source": "ia",
     "instagram": "échec : Instagram : Error validating application. Application has been deleted."
+  },
+  {
+    "date": "2026-12-16",
+    "type": "offer",
+    "id": "offer",
+    "key": "offre",
+    "source": "banque",
+    "instagram": "échec : Instagram : Error validating application. Application has been deleted."
   }
 ]
