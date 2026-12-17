@@ -278,5 +278,13 @@
     "key": "offre",
     "source": "banque",
     "instagram": "échec : Instagram : Error validating application. Application has been deleted."
+  },
+  {
+    "date": "2026-12-17",
+    "type": "tip",
+    "id": "ai-1797516550131",
+    "key": "Stop ! Ton CV fait peur",
+    "source": "ia",
+    "instagram": "échec : Instagram : Error validating application. Application has been deleted."
   }
 ]
