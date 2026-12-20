@@ -1,8 +1,7 @@
 name: Agent marketing (post du jour)
 
 on:
-  schedule:
-    - cron: "0 7 * * *" # tous les jours à 07h00 (heure d'Abidjan = UTC)
+  # Planification désactivée (compte Instagram bloqué). Lancement manuel uniquement.
   workflow_dispatch:
     inputs:
       type:
