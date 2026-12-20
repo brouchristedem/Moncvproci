@@ -302,5 +302,13 @@
     "key": "Envoyer ton CV par WhatsApp : quelle erreur fréquente ?",
     "source": "ia",
     "instagram": "échec : Instagram : Error validating application. Application has been deleted."
+  },
+  {
+    "date": "2026-12-20",
+    "type": "rule",
+    "id": "ai-1797772212792",
+    "key": "Inclue tes projets scolaires.",
+    "source": "ia",
+    "instagram": "échec : Instagram : Error validating application. Application has been deleted."
   }
 ]
